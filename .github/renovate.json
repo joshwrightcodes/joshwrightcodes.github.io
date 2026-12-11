@@ -28,5 +28,7 @@
       "packageNameTemplate": "https://github.com/Homebrew/install",
       "datasourceTemplate": "git-refs"
     }
-  ]
+  ],
+  "minimumReleaseAge": "7 days",
+  "internalChecksFilter": "strict"
 }
