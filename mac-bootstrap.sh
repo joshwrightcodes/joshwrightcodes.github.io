@@ -14,7 +14,7 @@ DEST="$HOME/ghq/github.com/$REPO"
 BREW="/opt/homebrew/bin/brew"
 # A reviewed commit of the official installer. Renovate proposes each new commit
 # in a pull request, for a person to review.
-BREW_INSTALLER="https://raw.githubusercontent.com/Homebrew/install/7986efac25016e41eed7e471666140c06f9d97cf/install.sh"
+BREW_INSTALLER="https://raw.githubusercontent.com/Homebrew/install/6096e4c85b4908be92dafd6e9a49633622a0003e/install.sh"
 
 say() {
 	printf '==> %s\n' "$*"
